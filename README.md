@@ -87,12 +87,6 @@ I enjoy solving hard technical problems, designing clean systems, and continuous
 - Deployed Docker-based services on AWS infrastructure
 - Integrated LLM-powered diagnostics and anomaly detection workflows using TensorFlow, PyTorch, and Hugging Face models
 
-### Software Engineering Intern — Murex
-- Contributed to backend features in the MX.3 financial trading platform
-- Executed 50+ financial workflow test scenarios using MXTest, GlobalQA, and Excel-based data injection
-- Supported implementation and testing of 15+ UI functionalities
-- Worked in Agile sprint cycles with peer reviews and cross-functional collaboration
-
 ### Software Engineering Intern — SAUGO 360
 - Built Angular frontend components across 10+ application pages
 - Reduced UI bugs by **25%** and manual QA effort by **40%**
