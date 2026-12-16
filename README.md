@@ -62,6 +62,7 @@ I enjoy solving hard technical problems, designing clean systems, and continuous
 
 ### Databases, Cloud & DevOps
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
@@ -137,7 +138,6 @@ A collection of algorithmic problem-solving solutions built through consistent p
 - 💻 Solved **1000+ algorithmic challenges** across LeetCode, Codeforces, HackerRank, and CodeChef
 - ♟️ Competitive chess player with a **2400 FIDE Elo**
 - 👥 Core member of Google Developer Student Club, contributing to collaborative web initiatives
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ---
 
 ## 📈 GitHub Stats
@@ -167,7 +167,7 @@ A collection of algorithmic problem-solving solutions built through consistent p
 
 - GitHub: [github.com/Alisweid168](https://github.com/Alisweid168)
 - LinkedIn: [linkedin.com/in/ali-sweidan](https://www.linkedin.com/in/ali-sweidan/)
-- Email: [ali.sweidan003@gmail.com](mailto:ali.sweidan0002@gmail.com)
+- Email: [ali.sweidan003@gmail.com](mailto:ali.sweidan003@gmail.com)
 - Location: Beirut, Lebanon
 
 ---
