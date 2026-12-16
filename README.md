@@ -73,6 +73,13 @@ I enjoy solving hard technical problems, designing clean systems, and continuous
 
 ## 💼 Experience Highlights
 
+### Software Engineer — SAUGO 360
+- Developed and maintained RESTful APIs with **Java and Spring Boot**, turning client requirements into secure, scalable designs
+- Secured APIs with **Spring Security and JWT**, and wrote test cases for login and permission flows
+- Designed data models with **JPA/Hibernate**, using MySQL and PostgreSQL
+- Delivered features in Agile sprints with planning, code reviews, and retrospectives
+- Built custom **Claude Agent Skills** to standardize API scaffolding and testing workflows
+
 ### Freelance AI Engineer — Medical AI Pipeline Development
 - Designed AI workflows that convert medical audio recordings into structured transcripts and clinical reports
 - Built evaluation pipelines for transcription accuracy and report quality
