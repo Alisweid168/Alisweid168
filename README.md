@@ -137,9 +137,7 @@ A collection of algorithmic problem-solving solutions built through consistent p
 - 💻 Solved **1000+ algorithmic challenges** across LeetCode, Codeforces, HackerRank, and CodeChef
 - ♟️ Competitive chess player with a **2400 FIDE Elo**
 - 👥 Core member of Google Developer Student Club, contributing to collaborative web initiatives
-- ☁️ AWS Certified Developer – Associate
-- ☁️ AWS Certified Solutions Architect – Associate
-
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ---
 
 ## 📈 GitHub Stats
@@ -169,7 +167,7 @@ A collection of algorithmic problem-solving solutions built through consistent p
 
 - GitHub: [github.com/Alisweid168](https://github.com/Alisweid168)
 - LinkedIn: [linkedin.com/in/ali-sweidan](https://www.linkedin.com/in/ali-sweidan/)
-- Email: [ali.sweidan0002@gmail.com](mailto:ali.sweidan0002@gmail.com)
+- Email: [ali.sweidan003@gmail.com](mailto:ali.sweidan0002@gmail.com)
 - Location: Beirut, Lebanon
 
 ---
