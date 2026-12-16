@@ -8,7 +8,7 @@ I build AI-powered applications, backend services, and automation workflows that
 
 [![GitHub followers](https://img.shields.io/github/followers/Alisweid168?label=Follow&style=social)](https://github.com/Alisweid168)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Sweidan-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ali-sweidan/)
-[![Email](https://img.shields.io/badge/Email-ali.sweidan0002%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:ali.sweidan0002@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ali.sweidan003%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:ali.sweidan003@gmail.com)
 
 </div>
 
