@@ -97,7 +97,6 @@ I enjoy solving hard technical problems, designing clean systems, and continuous
 
 ### Software Engineering Intern — SAUGO 360
 - Built Angular frontend components across 10+ application pages
-- Reduced UI bugs by **25%** and manual QA effort by **40%**
 - Developed 50+ Selenium automation tests with 80% test coverage
 - Built REST APIs with Node.js and connected frontend apps to backend databases
 
